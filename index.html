@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tuyển dụng chuyên viên bất động sản thổ cư Hà Nội - Thu nhập cao, hoa hồng hấp dẫn">
+    <title>Tuyển Dụng BDS Thổ Cư Hà Nội</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h2>BDS Thổ Cư HN</h2>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#benefits">Quyền lợi</a></li>
+                    <li><a href="#products">Sản phẩm</a></li>
+                    <li><a href="#register">Đăng ký</a></li>
+                </ul>
+                <button class="cta-button" onclick="scrollToSection('register')">ĐĂNG KÝ NGAY</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span>💼</span>
+                        <span>Tuyển dụng ngay</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Tuyển dụng chuyên viên<br>
+                        <span class="gradient-text">Bất động sản thổ cư</span><br>
+                        <span class="hero-title-highlight">tại Hà Nội</span>
+                    </h1>
+                    <p class="hero-description">
+                        Cơ hội nghề nghiệp hấp dẫn với thu nhập cao, hoa hồng từ 2-3% mỗi giao dịch. Chuyên về nhà ở, chung cư, nhà mặt phố tại Hà Nội. Môi trường làm việc chuyên nghiệp, đào tạo bài bản.
+                    </p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary btn-large" onclick="scrollToSection('register')">
+                            <span>ỨNG TUYỂN NGAY</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="hero-trust-text">Thu nhập trung bình 30-100 triệu/tháng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Về chúng tôi</span>
+                <h2 class="section-title">Chuyên môi giới BDS Thổ Cư Hà Nội</h2>
+                <p class="section-description">
+                    Đơn vị chuyên môi giới các loại hình bất động sản thổ cư tại Hà Nội, với kinh nghiệm nhiều năm trong ngành
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#fef3c7"/>
+                            <path d="M20 10L22 18L30 20L22 22L20 30L18 22L10 20L18 18L20 10Z" fill="#f59e0b"/>
+                        </svg>
+                    </div>
+                    <h3>Thu nhập cao</h3>
+                    <p>Hoa hồng 2-3% mỗi giao dịch, thu nhập không giới hạn</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#dbeafe"/>
+                            <circle cx="20" cy="15" r="5" fill="#3b82f6"/>
+                            <path d="M12 28C12 23 15 20 20 20C25 20 28 23 28 28" stroke="#3b82f6" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Đào tạo miễn phí</h3>
+                    <p>Chương trình đào tạo chuyên sâu về BDS thổ cư Hà Nội</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#dcfce7"/>
+                            <path d="M20 10L22 16H28L23 20L25 26L20 22L15 26L17 20L12 16H18L20 10Z" fill="#10b981"/>
+                        </svg>
+                    </div>
+                    <h3>Sản phẩm đa dạng</h3>
+                    <p>Nguồn hàng phong phú: nhà ở, chung cư, mặt phố</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#fce7f3"/>
+                            <rect x="12" y="12" width="16" height="16" rx="2" fill="#ec4899"/>
+                            <path d="M16 20L18 22L24 16" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Hỗ trợ tối đa</h3>
+                    <p>Marketing, tài liệu, công cụ làm việc chuyên nghiệp</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Quyền lợi</span>
+                <h2 class="section-title">Tại sao nên gia nhập?</h2>
+            </div>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-number">01</div>
+                    <div class="benefit-content">
+                        <h3>Thu nhập hấp dẫn</h3>
+                        <p>Hoa hồng 2-3% mỗi giao dịch, thu nhập trung bình 30-100 triệu/tháng cho các chuyên viên giỏi</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-number">02</div>
+                    <div class="benefit-content">
+                        <h3>Làm việc linh hoạt</h3>
+                        <p>Chủ động thời gian, không bị ràng buộc giờ giấc, phù hợp với lối sống hiện đại</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-number">03</div>
+                    <div class="benefit-content">
+                        <h3>Đào tạo bài bản</h3>
+                        <p>Được đào tạo miễn phí về kỹ năng bán hàng, kiến thức thị trường BDS Hà Nội</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-number">04</div>
+                    <div class="benefit-content">
+                        <h3>Nguồn hàng dồi dào</h3>
+                        <p>Tiếp cận hàng ngàn sản phẩm BDS thổ cư chất lượng tại Hà Nội</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Sản phẩm</span>
+                <h2 class="section-title">Loại hình BDS chúng tôi kinh doanh</h2>
+                <p class="section-description">
+                    Chuyên các loại hình BDS thổ cư tại Hà Nội
+                </p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">🏠</div>
+                    <h3>Nhà ở thổ cư</h3>
+                    <p>Nhà riêng, nhà phố tại các quận nội thành</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🏢</div>
+                    <h3>Chung cư</h3>
+                    <p>Căn hộ chung cư các phân khúc giá</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🏪</div>
+                    <h3>Nhà mặt phố</h3>
+                    <p>Mặt tiền kinh doanh, vị trí đắc địa</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🏘️</div>
+                    <h3>Nhà liền kề</h3>
+                    <p>Liền kề trong các khu đô thị mới</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🌳</div>
+                    <h3>Biệt thự</h3>
+                    <p>Biệt thự, nhà vườn cao cấp</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">📍</div>
+                    <h3>Đất nền</h3>
+                    <p>Đất thổ cư các quận huyện Hà Nội</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration" id="register">
+        <div class="container">
+            <div class="registration-wrapper">
+                <div class="registration-content">
+                    <span class="section-badge">Ứng tuyển ngay</span>
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 16px;">
+                        Đăng ký ứng tuyển
+                    </h2>
+                    <p style="font-size: 16px; color: #666; margin-bottom: 32px;">
+                        Điền thông tin để chúng tôi liên hệ và tư vấn về cơ hội nghề nghiệp
+                    </p>
+                    <div class="registration-stats">
+                        <div class="reg-stat">
+                            <div class="reg-stat-number">500+</div>
+                            <div class="reg-stat-label">Chuyên viên đang làm việc</div>
+                        </div>
+                        <div class="reg-stat">
+                            <div class="reg-stat-number">2-3%</div>
+                            <div class="reg-stat-label">Hoa hồng mỗi giao dịch</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="registration-form-wrapper">
+                    <form class="registration-form" id="registrationForm">
+                        <div class="form-group">
+                            <label for="fullName">Họ và tên *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Nguyễn Văn A" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="0912 345 678" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="yearOfBirth">Năm sinh</label>
+                            <input type="number" id="yearOfBirth" name="yearOfBirth" placeholder="1990" min="1960" max="2010">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Địa chỉ</label>
+                            <input type="text" id="address" name="address" placeholder="Quận/Huyện tại Hà Nội">
+                        </div>
+                        <div class="form-group">
+                            <label for="experience">Kinh nghiệm</label>
+                            <select id="experience" name="experience">
+                                <option value="">Chọn mức độ kinh nghiệm</option>
+                                <option value="none">Chưa có kinh nghiệm</option>
+                                <option value="under1">Dưới 1 năm</option>
+                                <option value="1-3">1-3 năm</option>
+                                <option value="over3">Trên 3 năm</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ghi chú</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Thời gian bạn có thể bắt đầu..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            <span>GỬI ĐƠN ỨNG TUYỂN</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BDS Thổ Cư Hà Nội</h3>
+                    <p>Đơn vị chuyên môi giới bất động sản thổ cư tại Hà Nội</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liên hệ</h3>
+                    <ul class="footer-links">
+                        <li>📞 Hotline: 024 xxxx xxxx</li>
+                        <li>✉️ Email: contact@bdsthocu-hn.vn</li>
+                        <li>🏠 Địa chỉ: Hà Nội</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Liên kết</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">Giới thiệu</a></li>
+                        <li><a href="#benefits">Quyền lợi</a></li>
+                        <li><a href="#products">Sản phẩm</a></li>
+                        <li><a href="#register">Ứng tuyển</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BDS Thổ Cư Hà Nội. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
